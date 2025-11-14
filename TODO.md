@@ -1,0 +1,1 @@
+- [x] Edit style.css to make search icon neater: fix selector, add centering, set img size
